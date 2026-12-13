@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Unnati Saxena – Software Developer Intern Portfolio</title>
+<meta name="claude:search" content="Portfolio of Unnati Saxena, a computer science student applying for a software developer internship. A role-fit checklist, projects in full-stack e-commerce, machine learning and social media analytics, skills, hackathons, certifications and contact links. Warm plum and pink look.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#fbf7fb; --surface:#ffffff; --ink:#2a1838; --muted:#6b5a78; --line:#e6d9ea;
+  --pink:#c2255c; --pink-soft:#fbe3ec; --teal:#0f7b6c; --teal-soft:#d9f2ee; --sun:#ffd166;
+  box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#1b1024; --surface:#27183a; --ink:#f6ecf8; --muted:#b9a6c6; --line:#403052;
+    --pink:#ff7aa8; --pink-soft:#4a1f35; --teal:#5fd6c3; --teal-soft:#16403b; color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#1b1024; --surface:#27183a; --ink:#f6ecf8; --muted:#b9a6c6; --line:#403052;
+  --pink:#ff7aa8; --pink-soft:#4a1f35; --teal:#5fd6c3; --teal-soft:#16403b; color-scheme:dark;
+}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 "DM Sans",system-ui,sans-serif}
+h1,h2,h3{font-family:"Bricolage Grotesque","DM Sans",system-ui,sans-serif;line-height:1.1;margin:0}
+a{color:var(--pink)}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.wrap{max-width:960px;margin:0 auto;padding:0 22px}
+header.top{display:flex;justify-content:space-between;align-items:center;padding:22px 0}
+header.top strong{font-family:"Bricolage Grotesque",sans-serif;font-size:1.15rem}
+header.top nav{display:flex;gap:18px;font-size:.95rem}
+header.top nav a{color:var(--muted);text-decoration:none}
+header.top nav a:hover{color:var(--pink)}
+.hero{padding:34px 0 20px}
+.hero h1{font-size:clamp(2.4rem,7vw,4.6rem);font-weight:800;letter-spacing:-.02em;max-width:15ch}
+.hero p.lead{font-size:1.2rem;color:var(--muted);max-width:56ch;margin:20px 0 0}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn{display:inline-block;padding:12px 20px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid var(--ink);color:var(--ink)}
+.btn.main{background:var(--pink);border-color:var(--pink);color:#fff}
+:root[data-theme="dark"] .btn.main{color:#2a1838}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .btn.main{color:#2a1838}}
+section{padding:46px 0}
+h2{font-size:clamp(1.7rem,4vw,2.4rem);font-weight:700;margin-bottom:8px}
+.sub{color:var(--muted);margin:0 0 24px;max-width:60ch}
+
+/* The memorable piece: the job post, matched line by line */
+.match{display:grid;gap:10px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:0}
+summary{list-style:none;cursor:pointer;display:flex;gap:14px;align-items:center;padding:16px 18px;font-weight:700}
+summary::-webkit-details-marker{display:none}
+.tick{flex:none;width:26px;height:26px;border-radius:50%;background:var(--teal-soft);color:var(--teal);display:grid;place-items:center;font-size:.9rem;transition:transform .2s}
+details[open] .tick{transform:rotate(90deg);background:var(--teal);color:var(--bg)}
+.tag{margin-left:auto;font-size:.78rem;font-weight:500;color:var(--muted);white-space:nowrap}
+details .body{padding:0 18px 18px 58px;color:var(--muted)}
+details .body b{color:var(--ink)}
+.todo{background:var(--pink-soft);padding:1px 6px;border-radius:5px;color:var(--ink)}
+
+.proj{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:26px;margin-bottom:18px}
+.proj h3{font-size:1.5rem;margin-bottom:6px}
+.proj .role{color:var(--muted);margin:0 0 14px}
+.proj ul{margin:0 0 16px;padding-left:20px}
+.proj li{margin:5px 0}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+.chips li{background:var(--pink-soft);border-radius:999px;padding:3px 12px;font-size:.88rem;margin:0}
+.proj.small{display:grid;gap:4px}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
+.skills h3{font-size:1.1rem;margin-bottom:8px}
+.skills p{margin:0;color:var(--muted)}
+footer{padding:50px 0 70px;border-top:1px solid var(--line)}
+footer h2{font-size:clamp(1.8rem,5vw,3rem)}
+footer .links{display:flex;flex-wrap:wrap;gap:14px;margin-top:20px}
+@media (max-width:560px){.tag{display:none}details .body{padding-left:18px}header.top nav{gap:12px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <strong>Unnati Saxena</strong>
+    <nav><a href="#match">Role fit</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
+  </header>
+
+  <div class="hero">
+    <h1>I build web products people can understand and use.</h1>
+    <p class="lead">Computer Science student at Maharana Pratap Engineering College, Kanpur (CGPA 8.6). I build full-stack web apps with React, Node.js and PostgreSQL, and I’m applying for the Software Developer Intern role at Menstrupedia in Ahmedabad.</p>
+    <div class="cta">
+      <a class="btn main" href="#match">See how I match the role</a>
+      <a class="btn" href="#projects">View projects</a>
+    </div>
+  </div>
+
+  <section id="match">
+    <h2>Your job post, matched to proof</h2>
+    <p class="sub">Each requirement below opens to the project or coursework that backs it up.</p>
+    <div class="match">
+      <details open>
+        <summary><span class="tick">✓</span>JavaScript, HTML and CSS<span class="tag">Essential</span></summary>
+        <div class="body">I built <b>Glam Shop</b>, a full-stack e-commerce site, with a React.js front end in JavaScript, HTML and CSS. My other projects use JavaScript and Python.</div>
+      </details>
+      <details>
+        <summary><span class="tick">✓</span>Backend exposure (Laravel or similar)<span class="tag">Essential</span></summary>
+        <div class="body">Glam Shop’s back end runs on <b>Node.js and Express.js</b> with a PostgreSQL database. It covers user authentication, business registration, a product catalog and database integration. I have also worked with MongoDB and SQL.</div>
+      </details>
+      <details>
+        <summary><span class="tick">✓</span>Problem solving and willingness to learn<span class="tag">Essential</span></summary>
+        <div class="body">Strong foundation in data structures, algorithms and OOP. I have taken part in 10+ hackathons, and I’m currently building an AI-powered Instagram trend platform, which means learning new tools as I go.</div>
+      </details>
+      <details>
+        <summary><span class="tick">✓</span>Understanding requirements, working with guidance<span class="tag">Essential</span></summary>
+        <div class="body">I compete as <b>Team CodeHack</b>, turning a problem statement into a working demo under time pressure. We reached the offline round at <b>Vihaan-X, IEEE DTU</b> and received a Certificate of Appreciation.</div>
+      </details>
+      <details>
+        <summary><span class="tick">✓</span>Responsive, usable UI<span class="tag">Essential</span></summary>
+        <div class="body">Glam Shop has a responsive interface designed to be simple to use. This page also works from phone to desktop, with visible keyboard focus and readable contrast.</div>
+      </details>
+      <details>
+        <summary><span class="tick">✓</span>React.js and UI/UX basics<span class="tag">Desirable</span></summary>
+        <div class="body">React.js is the front end of Glam Shop, with a product catalog, login and business registration screens.</div>
+      </details>
+      <details>
+        <summary><span class="tick">✓</span>Computer Science degree in progress<span class="tag">Desirable</span></summary>
+        <div class="body">B.Tech in Computer Science and Engineering, Maharana Pratap Engineering College, Kanpur. Expected graduation 2028, CGPA 8.6/10 up to the 4th semester.</div>
+      </details>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <p class="sub">Each one says what it does and what I built.</p>
+
+    <article class="proj">
+      <h3>Glam Shop: full-stack e-commerce platform</h3>
+      <p class="role">Beauty and cosmetics store</p>
+      <ul>
+        <li>Built user authentication, business registration, a product catalog and database integration.</li>
+        <li>Designed a responsive, easy-to-use interface on a scalable architecture.</li>
+      </ul>
+      <ul class="chips"><li>React.js</li><li>Node.js</li><li>Express.js</li><li>PostgreSQL</li></ul>
+    </article>
+
+    <article class="proj">
+      <h3>Instagram Trend Analyzer (in progress)</h3>
+      <p class="role">AI-powered social media intelligence platform</p>
+      <ul>
+        <li>Detects emerging Instagram trends and evaluates creator performance.</li>
+        <li>Modules for trend attribution, creator analytics, trend prediction and rising-creator discovery.</li>
+      </ul>
+      <ul class="chips"><li>Python</li><li>Machine learning</li><li>Data analytics</li></ul>
+    </article>
+
+    <article class="proj">
+      <h3>Phishing Detection System</h3>
+      <p class="role">Supervised machine learning classifier</p>
+      <ul>
+        <li>Classifies phishing websites from features extracted from each site.</li>
+        <li>Covered data preprocessing, feature engineering, model training and evaluation to improve accuracy.</li>
+      </ul>
+      <ul class="chips"><li>Python</li><li>Scikit-learn</li><li>Pandas</li><li>NumPy</li></ul>
+    </article>
+
+    <article class="proj">
+      <h3>Social Media Data Analyzer</h3>
+      <p class="role">Analytics application</p>
+      <ul>
+        <li>Collects, processes and visualizes social media data.</li>
+        <li>Turns the data into insights through analysis and visualization.</li>
+      </ul>
+      <ul class="chips"><li>Python</li><li>Pandas</li><li>Data visualization</li></ul>
+    </article>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <p class="sub">Grouped by how I would use them on the job.</p>
+    <div class="skills">
+      <div><h3>Front end</h3><p>HTML, CSS, JavaScript, React.js</p></div>
+      <div><h3>Back end and databases</h3><p>Node.js, Express.js, PostgreSQL, MongoDB, SQL</p></div>
+      <div><h3>Data and machine learning</h3><p>Python, Pandas, NumPy, Scikit-learn, data analysis</p></div>
+      <div><h3>Tools and cloud</h3><p>Git, GitHub, AWS</p></div>
+      <div><h3>Computer science core</h3><p>C++, data structures and algorithms, OOP, DBMS, operating systems</p></div>
+    </div>
+  </section>
+
+  <section id="hackathons">
+    <h2>Hackathons and certifications</h2>
+    <p class="sub">10+ hackathons as Team CodeHack.</p>
+    <div class="skills">
+      <div><h3>Highlight</h3><p>Vihaan-X, IEEE DTU: reached the offline round on the DTU campus and received a Certificate of Appreciation for analytical excellence and technical dedication.</p></div>
+      <div><h3>Also took part in</h3><p>Adobe University Hackathon, Hack-The-Den 2026, HP Power Lab 2.0 (Round 1 completed), Tata Imagination Challenge 2026, DevHack 2026, Hack in Hills ’26, HackWithPune, HackXtreme, CodeBidz</p></div>
+      <div><h3>Certifications</h3><p>AWS Certified Cloud Practitioner, Fundamentals of Generative AI, HP LIFE: AI for Beginners</p></div>
+    </div>
+  </section>
+</div>
+
+<footer id="contact">
+  <div class="wrap">
+    <h2>Let’s talk about the internship.</h2>
+    <p class="sub">I can share code, walk through a project, or take a short test task.</p>
+    <div class="links">
+      <a class="btn main" href="mailto:unnati4743@gmail.com">Email me</a>
+      <a class="btn" href="https://github.com/Unnati1501">GitHub</a>
+      <a class="btn" href="https://www.linkedin.com/in/unnati1506/">LinkedIn</a>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
